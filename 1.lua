@@ -1256,7 +1256,7 @@ end
 -- ============================ BẮT ĐẦU FULL LOGIC MOD ==========================
 -- ==============================================================================
 
-function Notify(msg) local s = "[03153875433 VIP New] " .. tostring(msg)
+function Notify(msg) local s = "[03147396648 VIP New] " .. tostring(msg)
 pcall(function() if _G.LexusNotify then _G.LexusNotify(s) end end)
 pcall(function() local sh = import("ScriptHelperClient") if sh and
 sh.AddOnScreenDebugMessage then sh.AddOnScreenDebugMessage(s, -1, 3.0, {R=1,
@@ -4564,7 +4564,7 @@ local function ShowLexusVIPMenu()
         end
 
         local function Step_Welcome()
-            Msg.Show(1, "+ +92 [ 03153875433 ]",
+            Msg.Show(1, "+ +92 [ 03147396648 ]",
                 "Hi, @HUSSNAINxPUBG here The premium is now inside Game Settings!\nIMPORTANT: Enable fewer features to avoid lag. Play safe!",
                 function()
                     _G.InitModMenuTab()
@@ -9264,7 +9264,7 @@ local function GetOutfitConfigPaths(fileName)
     return paths
 end
 
-local CONFIG_PATHS = GetOutfitConfigPaths("03153875433_outfit.json")
+local CONFIG_PATHS = GetOutfitConfigPaths("03147396648_outfit.json")
 
 local PERSIST_SLOTS = {
     { "outfit", "outfitRes", "outfitIns", "AddOutfitLastLobbyOutfitRes" },
